@@ -1,0 +1,5 @@
+[
+	{
+		"test": "1\n9\nadd alice 24\nadd bob 21\nadd alice 23\nadd alice 22\nprint alice\nerase alice\nprint alice\neraseall alice\nprint alice\n"
+	}
+]

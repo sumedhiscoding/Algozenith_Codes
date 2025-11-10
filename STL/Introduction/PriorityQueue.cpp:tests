@@ -1,0 +1,5 @@
+[
+	{
+		"test": "1\n6\nadd 4\nadd 5\nadd 3\nprint\nremove\nprint\n"
+	}
+]

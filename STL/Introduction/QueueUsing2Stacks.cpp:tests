@@ -1,0 +1,5 @@
+[
+	{
+		"test": "1\n7\npush 3\npush 5\npop\nfront\npush 7\npop\npop\n"
+	}
+]
